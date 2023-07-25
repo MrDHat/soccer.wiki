@@ -186,5 +186,3 @@ More information about this folder & usage is here: [https://creatorstack.atlass
 ## .vscode
 
 The `vscode` folder is a special folder that contains vscode launch configurations for running & debugging the application code.
-
-More information about this folder & usage is here: [https://creatorstack.atlassian.net/wiki/spaces/TD/pages/521502519](https://creatorstack.atlassian.net/wiki/spaces/TD/pages/521502519)
